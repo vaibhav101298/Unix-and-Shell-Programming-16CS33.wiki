@@ -1,4 +1,4 @@
-Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+****Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
 
 COMMAND NAME:        usermod
@@ -22,6 +22,6 @@ OPTION DESCRIPTION:
 -U  :                The ‘-U‘ option is used to unlock any locked user, this will remove the ! before the encrypted 
                      password.Unlock a user's password. This removes the '!' in front of encrypted password. You can't use 
                      this option with -p or -L.
-                     Note: if you wish to unlock the account (not only access with a password), you should also set the 
+                      Note:if you wish to unlock the account (not only access with a password), you should also set the 
                            EXPIRE_DATE (for example to 99999, or to the EXPIRE value from /etc/default/useradd).
 
