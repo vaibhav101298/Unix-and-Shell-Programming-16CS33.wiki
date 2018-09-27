@@ -28,5 +28,6 @@ OUTPUT  :  ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS3
                      this option with -p or -L.
                       Note:if you wish to unlock the account (not only access with a password), you should also set the 
                            EXPIRE_DATE (for example to 99999, or to the EXPIRE value from /etc/default/useradd).
+
 OUTPUT : ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/blob/master/PSX_20180925_224836.jpg)
 
