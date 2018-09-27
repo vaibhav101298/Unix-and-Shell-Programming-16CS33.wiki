@@ -20,7 +20,7 @@ OPTION DESCRIPTION:
                      field to blank causes the system to select the default login shell.
 
 
-OUTPUT  :            ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming 16CS33/blob/master/PSX_20180925_145703.jpg)
+OUTPUT  :            ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming16CS33/blob/master/PSX_20180925_145703.jpg)
 
 
 -U  :                The ‘-U‘ option is used to unlock any locked user, this will remove the ! before the encrypted 
