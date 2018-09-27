@@ -19,7 +19,6 @@ OPTION DESCRIPTION:
                      with 'usermod' command using option '-s' (shell).The name of the user's new login shell. Setting this 
                      field to blank causes the system to select the default login shell.
 
-
 OUTPUT  :  ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/blob/master/PSX_20180925_145703.jpg)
 
 
