@@ -1,4 +1,4 @@
-![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/blob/master/PSX_20180925_224836.jpg)![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/blob/master/PSX_20180925_145703.jpg)![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/upload/master)
+![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/blob/master/PSX_20180925_224836.jpg)![](https://github.com/vaibhav101298/Unix-and-Shell-Programming-16CS33/upload/master)
 ****Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
 
@@ -18,6 +18,10 @@ OPTION DESCRIPTION:
 -s  :                The user login shell can be changed or defined during user creation with useradd command or changed 
                      with 'usermod' command using option '-s' (shell).The name of the user's new login shell. Setting this 
                      field to blank causes the system to select the default login shell.
+
+
+OUTPUT  :            ![](https://github.com/vaibhav101298/Unix-and-Shell-Programming 
+                     16CS33/blob/master/PSX_20180925_145703.jpg)
 
 
 -U  :                The ‘-U‘ option is used to unlock any locked user, this will remove the ! before the encrypted 
